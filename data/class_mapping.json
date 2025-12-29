@@ -1,0 +1,12 @@
+{
+  "c": 0,
+  "down": 1,
+  "fist": 2,
+  "fist_moved": 3,
+  "index": 4,
+  "l": 5,
+  "ok": 6,
+  "palm": 7,
+  "palm_moved": 8,
+  "thumb": 9
+}
